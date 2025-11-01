@@ -54,7 +54,7 @@
         </div>
         
         <div class="py-8 w-full px-4">
-            @livewire('users.curso-online')
+           
         </div>
     </div>
     @push('js')

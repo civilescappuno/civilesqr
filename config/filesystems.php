@@ -32,15 +32,7 @@ return [
 
     'disks' => [
 
-        'google' => [
-                'driver' => 'google',
-                'clientId' => env('GOOGLE_DRIVE_CLIENT_ID'),
-                'clientSecret' => env('GOOGLE_DRIVE_CLIENT_SECRET'),
-                'refreshToken' => env('GOOGLE_DRIVE_REFRESH_TOKEN'),
-                'folder_id' => env('GOOGLE_DRIVE_FOLDER_ID'),
-                'teamDriveId' => null,
-                'service_account_credentials_json' => storage_path('app/google/credentials.json'),
-            ],
+
 
 
         'local' => [
